@@ -1,6 +1,6 @@
 <h1 align="center">Hey there! I'm Liam</h1>
 <p align="center">
-  This is my private GitHub Account, find my projects at [https://codeberg.org/liamfriedrich](https://codeberg.org/liamfriedrich)
+  This is my private GitHub Account, find my projects at https://codeberg.org/liamfriedrich
 </p>
 
 <h3 align="center">Current working Stack:</h3>
